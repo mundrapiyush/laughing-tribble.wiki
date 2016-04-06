@@ -7,7 +7,7 @@ Salient Features of the application are:
 
 In addition to above mentioned features, the application is deployed on Amazon Cloud. The architecture of the application can be found below:
 
-
+![](http://www.gliffy.com/go/publish/image/10363839/L.png)
 
 **High Availability**
 The Amazon Elastic Load Balancer fronts the WebServers running on the Amazon EC2 Instances. 
